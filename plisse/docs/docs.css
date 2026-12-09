@@ -51,5 +51,9 @@ details summary{cursor:pointer;color:var(--rouge);font-weight:600;font-size:14px
 .pager a:hover{border-color:var(--ink)}
 footer.foot{border-top:1px solid var(--line);padding:26px;text-align:center;font-size:13px;color:var(--muted)}
 .hit{display:none}
+.form{display:grid;gap:14px;max-width:640px;margin:26px 0;padding:24px;border:1px solid var(--line);border-radius:var(--r)}.form label{display:grid;gap:6px;font-size:14px;font-weight:600}.form small{font-weight:400;color:var(--muted)}
+.form input,.form select,.form textarea{font:inherit;font-weight:400;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--rouge);outline-offset:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.btn{justify-self:start;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:13px 26px;font:inherit;font-size:13px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}.btn:hover{background:var(--rouge)}
+@media (max-width:600px){.row2{grid-template-columns:1fr}}
 @media (max-width:900px){.wrap{display:block}nav.side{position:fixed;inset:68px 0 0 0;height:auto;background:#fff;z-index:30;transform:translateX(-100%);transition:transform .3s;border:0}
 body.nav-open nav.side{transform:none}.menu-btn{display:block}main{padding:30px 20px 70px}.grid3{grid-template-columns:1fr}.top a.pill.hide-sm{display:none}}
