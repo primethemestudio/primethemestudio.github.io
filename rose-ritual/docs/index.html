@@ -1,70 +1,14 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rosé Ritual Shopify Theme — Documentation</title>
-<meta name="description" content="Step-by-step guide to install and customise the Rosé Ritual Shopify theme: header, menus, homepage, colours, fonts, products and footer.">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rosé Ritual theme documentation</title><meta name="description" content="Step-by-step guide with screenshots to install and customise the Rosé Ritual Shopify theme: header, categories, homepage, colours, products and footer.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{--wine:#4D1020;--blush:#F6E3E3;--rose:#C9627A;--paper:#FBF7F4;--ink:#2a1a1e;--line:#ead7d9}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.65 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
-a{color:var(--wine)}
-header.top{background:var(--wine);color:#fff;padding:56px 24px 48px;text-align:center}
-header.top h1{font:400 clamp(34px,5vw,54px)/1.1 "DM Serif Display",serif;margin:0 0 10px}
-header.top p{margin:0 auto;max-width:640px;opacity:.85}
-.wrap{display:grid;grid-template-columns:250px 1fr;gap:40px;max-width:1180px;margin:0 auto;padding:40px 24px 80px}
-nav.toc{position:sticky;top:20px;align-self:start;font-size:14px}
-nav.toc b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin:0 0 8px}
-nav.toc a{display:block;padding:5px 0 5px 12px;border-left:2px solid var(--line);text-decoration:none;color:var(--ink)}
-nav.toc a:hover{border-color:var(--wine);color:var(--wine)}
-main section{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 32px;margin-bottom:24px}
-h2{font:400 30px/1.2 "DM Serif Display",serif;color:var(--wine);margin:0 0 14px}
-h3{font-size:17px;margin:24px 0 8px;color:var(--wine)}
-ol,ul{padding-left:22px} li{margin:6px 0}
-.path{display:inline-block;background:var(--blush);color:var(--wine);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:500}
-.tip{background:var(--blush);border-left:4px solid var(--rose);border-radius:10px;padding:14px 18px;margin:16px 0}
-.warn{background:#fff4e5;border-left:4px solid #d98a1c;border-radius:10px;padding:14px 18px;margin:16px 0}
-code{background:#f4eaeb;border-radius:5px;padding:1px 6px;font-size:14px}
-pre{background:#2a1a1e;color:#fbeff1;border-radius:12px;padding:16px 18px;overflow:auto;font-size:13.5px;line-height:1.55}
-pre code{background:none;padding:0;color:inherit}
-table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0}
-th,td{text-align:left;border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:top}
-th{color:var(--wine)}
-.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:10px}
-.quick a{display:block;background:var(--blush);border-radius:12px;padding:14px 16px;text-decoration:none;font-weight:500}
-footer{text-align:center;padding:30px;color:#7a6468;font-size:14px}
-@media(max-width:860px){.wrap{grid-template-columns:1fr}nav.toc{position:static}main section{padding:22px 18px}}
-</style>
-</head>
-<body>
-<header class="top">
-  <h1>Rosé Ritual Documentation</h1>
-  <p>Everything you need to set up and customise your nail &amp; beauty Shopify theme, step by step. No coding needed, except one small copy-and-paste for the header categories.</p>
-</header>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css"></head><body>
+<header class="top"><button class="menu-btn" aria-label="Menu">☰</button><a class="brand" href="#start">Rosé Ritual<small>Docs</small></a><span class="grow"></span>
+<a class="pill hide-sm" href="https://new-theme-b.myshopify.com/" rel="noopener">Demo store</a><a class="pill" href="https://www.etsy.com/shop/PrimeThemeStudio" rel="noopener">Support</a></header>
+<div class="wrap"><nav class="side" aria-label="Documentation"><input class="search" type="search" placeholder="Search the docs" aria-label="Search the docs"><h5>Guide</h5><a href="#start" data-k="1. before you start">1. Before you start</a><a href="#install" data-k="2. install the theme">2. Install the theme</a><a href="#editor" data-k="3. how the theme editor works">3. How the theme editor works</a><a href="#header" data-k="4. header: logo, menu &amp; categories">4. Header: logo, menu &amp; categories</a><a href="#categories" data-k="5. add, remove or rename header categories">5. Add, remove or rename header categories</a><a href="#announcement" data-k="6. announcement bar">6. Announcement bar</a><a href="#homepage" data-k="7. homepage sections">7. Homepage sections</a><a href="#colors" data-k="8. colours, fonts &amp; brand">8. Colours, fonts &amp; brand</a><a href="#products" data-k="9. products &amp; collections">9. Products &amp; collections</a><a href="#pages" data-k="10. about, contact &amp; faq pages">10. About, Contact &amp; FAQ pages</a><a href="#footer" data-k="11. footer">11. Footer</a><a href="#faq" data-k="12. common problems">12. Common problems</a><a href="#help" data-k="13. get help">13. Get help</a></nav>
+<main id="main"><p class="kicker">Rosé Ritual · Nail &amp; beauty Shopify theme</p><h1>Rosé Ritual documentation</h1>
+<p class="lead">Set up and customise your store step by step, with screenshots. Almost everything is done in the Shopify theme editor, without code. The only exception is the header categories: one small copy-and-paste.</p>
 
-<div class="wrap">
-<nav class="toc">
-  <b>Contents</b>
-  <a href="#start">1. Before you start</a>
-  <a href="#install">2. Install the theme</a>
-  <a href="#editor">3. How the theme editor works</a>
-  <a href="#header">4. Header: logo, menu &amp; categories</a>
-  <a href="#categories">5. Add, remove or rename header categories</a>
-  <a href="#announcement">6. Announcement bar</a>
-  <a href="#homepage">7. Homepage sections</a>
-  <a href="#colors">8. Colours, fonts &amp; brand</a>
-  <a href="#products">9. Products &amp; collections</a>
-  <a href="#pages">10. About, Contact &amp; FAQ pages</a>
-  <a href="#footer">11. Footer</a>
-  <a href="#faq">12. Common problems</a>
-  <a href="#help">13. Get help</a>
-</nav>
-
-<main>
 
 <section id="start">
 <h2>1. Before you start</h2>
@@ -99,7 +43,11 @@ footer{text-align:center;padding:30px;color:#7a6468;font-size:14px}
 <li><b>Middle:</b> a live preview of your store. Click anything in the preview to open its settings.</li>
 <li><b>Top bar dropdown</b> (it says “Home page”): switch to Product, Collection, Cart, Pages and other templates.</li>
 </ul>
-<h3>Common actions</h3>
+<div class="emap"><div class="emap__side"><p class="emap__t">Theme editor sidebar</p>
+<p class="emap__g">Header</p><ul><li>Announcement bar</li><li>Studio header <em>(logo, menu, search, Menu campaign blocks)</em></li></ul>
+<p class="emap__g">Template (Home page)</p><ul><li>Campaign cover <em>(slideshow)</em></li><li>Product and design edit</li><li>Editorial photo grid</li><li>Editorial split</li><li>Shop by category</li><li>Customer reviews</li><li>Store benefits</li><li>Nail guide and kit cards</li><li>Nail studio FAQs</li><li>Studio newsletter</li><li class="add">+ Add section</li></ul>
+<p class="emap__g">Footer</p><ul><li>Studio footer</li></ul><p class="emap__gear">⚙ Theme settings: colours, fonts, brand</p></div>
+<div class="emap__note"><p><b>Click a name on the left</b> and its settings open on the right.</p><p>Or <b>click anything in the preview</b> and the editor jumps to that section.</p><p>The dropdown at the top (<b>Home page ▾</b>) switches to Product, Collection, Pages and other templates.</p><p>Click <b>Save</b> at the top right when you're done.</p></div></div><h3>Common actions</h3>
 <ul>
 <li><b>Edit a section:</b> click its name in the left sidebar. Its settings open on the right.</li>
 <li><b>Hide a section:</b> hover over it and click the <b>eye icon</b>.</li>
@@ -112,7 +60,7 @@ footer{text-align:center;padding:30px;color:#7a6468;font-size:14px}
 </section>
 
 <section id="header">
-<h2>4. Header: logo, menu &amp; categories</h2>
+<h2>4. Header: logo, menu &amp; categories</h2><figure class="shot"><img src="img/header.jpg" alt="Rosé Ritual header with numbered parts" loading="lazy"><figcaption><b>1</b> Announcement bar (Header › Announcement bar) · <b>2</b> Search: the suggestions are in Studio header › Suggested searches · <b>3</b> the 6 categories, changed in code (see section 5) · <b>4</b> Logo (Studio header › Logo) · <b>5</b> Account, wishlist and cart icons (automatic)</figcaption></figure>
 <p>The header has two parts:</p>
 <ol>
 <li><b>Announcement bar:</b> the moving line of text at the very top (see <a href="#announcement">section 6</a>).</li>
@@ -132,8 +80,8 @@ footer{text-align:center;padding:30px;color:#7a6468;font-size:14px}
 <li>In the theme editor, open <b>Header → Studio header</b>. Under <b>Main navigation</b>, choose that menu, then click <b>Save</b>.</li>
 </ol>
 <h3>Change the search suggestions</h3>
-<p><b>Studio header → Suggested searches</b>: type the words you want, separated by commas, for example <code>Press-on nails, French tips, Nail care</code>.</p>
-<h3>Change the photos in the drop-down (mega) menus</h3>
+<p><b>Studio header → Suggested searches</b>: type the words you want, separated by commas, for example <code>Press-on nails, French tips, Nail care</code>.</p><figure class="shot"><img src="img/search.jpg" alt="Search sheet with popular searches" loading="lazy"><figcaption><b>1</b> These chips are your Suggested searches. <b>2</b> The category tiles follow the same 6 header categories.</figcaption></figure>
+<h3>Change the photos in the drop-down (mega) menus</h3><figure class="shot"><img src="img/mega.jpg" alt="Press-On Nails mega menu" loading="lazy"><figcaption><b>1</b> The category name and its sub-links (By length, By shape…) are set in code. <b>2</b> The large photo, heading and link come from a <b>Menu campaign</b> block.</figcaption></figure>
 <ol>
 <li>In <b>Studio header</b>, click <b>Add block → Menu campaign</b>.</li>
 <li>In <b>Menu item handle</b>, type which category it belongs to, for example <code>press-on-nails</code>, <code>nail-art</code>, <code>nail-polish</code>, <code>nail-accessories</code>, <code>nail-care</code> or <code>nail-tools-kits</code>.</li>
@@ -145,7 +93,7 @@ footer{text-align:center;padding:30px;color:#7a6468;font-size:14px}
 <h2>5. Add, remove or rename header categories</h2>
 <p>The 6 category links in the header (<b>Press-On Nails, Nail Art, Nail Polish, Accessories, Nail Care, Tools &amp; Kits</b>) are written into the theme files. You won't find them in Navigation or in the editor sidebar, so you have to change them with a small copy-and-paste in the code. It takes about 2 minutes.</p>
 
-<h3>Step 1: Open the code editor</h3>
+<figure class="shot shot--phone"><img src="img/m-menu.jpg" alt="Phone menu with 6 category rows" loading="lazy"><figcaption>On phones the same 6 categories show in the Shop menu. That list is in <code>snippets/rr-mobile-nav.liquid</code>.</figcaption></figure><h3>Step 1: Open the code editor</h3>
 <ol>
 <li>Go to <span class="path">Online Store → Themes</span>.</li>
 <li>On Rosé Ritual, click <b>··· → Edit code</b>.</li>
@@ -201,14 +149,14 @@ assign cat_handles = 'press-on-nails|nail-art|nail-polish|nail-accessories|nail-
 <section id="homepage">
 <h2>7. Homepage sections</h2>
 <p>With <b>Home page</b> selected in the top dropdown, every block you see is a section in the left sidebar under <b>Template</b>.</p>
-<h3>The slideshow (Campaign cover)</h3>
+<p>Here is the whole demo home page. Each number is one section in the editor sidebar, from top to bottom:</p><figure class="shot shot--tall"><img src="img/home-map.jpg" alt="Full home page with section names" loading="lazy"><figcaption>Scroll inside the picture to see the whole page. The names match the section names in the theme editor.</figcaption></figure><h3>The slideshow (Campaign cover)</h3><figure class="shot"><img src="img/home.jpg" alt="Slideshow with numbered parts" loading="lazy"><figcaption><b>1</b> Campaign cover section · <b>2</b> Cover headline and Caption · <b>3</b> Button text and Shop destination · <b>4</b> one line per slide; each slide is a Landscape campaign block · <b>5</b> Landscape photo, plus a separate Mobile photo for phones</figcaption></figure>
 <ol>
 <li>Click the <b>Campaign cover</b> section. Each slide is a <b>Landscape campaign</b> block under it. Here you can also set <b>Play slides automatically</b> and <b>Seconds per slide</b>.</li>
 <li>Click a slide to change its <b>Landscape photo</b>, <b>Mobile photo</b>, <b>Cover headline</b>, <b>Caption</b>, <b>Button</b> text and <b>Shop destination</b> or <b>Custom link</b>.</li>
 <li>To add a slide, click <b>Add block → Landscape campaign</b>. To remove one, click it and then <b>Remove block</b>. Drag the ⋮⋮ handle to change the order.</li>
 <li>For best results, use landscape images about <b>2200 × 1240 px</b>.</li>
 </ol>
-<h3>Other sections</h3>
+<figure class="shot shot--phone"><img src="img/m-home.jpg" alt="Home page on a phone" loading="lazy"><figcaption>The same slideshow on a phone uses the <b>Mobile photo</b>.</figcaption></figure><h3>Other sections</h3>
 <p>Click any section (featured products, categories, reviews, FAQ, newsletter and more) to change its text, images and the collection it shows. To show products, pick a collection in the section's <b>Collection</b> setting.</p>
 <h3>Add a new section</h3>
 <p>Click <b>+ Add section</b> under Template and choose from the Rosé Ritual sections. Then drag it where you want it.</p>
@@ -227,18 +175,18 @@ assign cat_handles = 'press-on-nails|nail-art|nail-polish|nail-accessories|nail-
 </section>
 
 <section id="products">
-<h2>9. Products &amp; collections</h2>
+<h2>9. Products &amp; collections</h2><figure class="shot"><img src="img/product.jpg" alt="Product page" loading="lazy"><figcaption>Product page: photos, title, price and description come from <b>Products</b> in your Shopify admin. The service tiles and accordions are in the theme editor under <b>Products › Default product</b>.</figcaption></figure>
 <ul>
 <li><b>Add products:</b> <span class="path">Products → Add product</span>. Add a title, photos (square 1:1 images look best), price and description, and make sure the product is available on the <b>Online Store</b> sales channel.</li>
 <li><b>Collections:</b> <span class="path">Products → Collections → Create collection</span>. To make a collection open from a header category, give it the matching handle (see <a href="#categories">section 5</a>).</li>
 <li><b>Product page layout:</b> in the theme editor, switch the top dropdown to <b>Products → Default product</b>. There you can change the service tiles, accordions, reviews and recommendations.</li>
 <li><b>Filters</b> on collection and search pages come from the <b>Shopify Search &amp; Discovery</b> app. Install it free from the Shopify App Store to choose which filters show.</li>
 </ul>
-<div class="tip">The demo store shows sample products and photos. Your new store won't have them, so sections show placeholders until you add your own products and pick your collections in each section.</div>
+<figure class="shot"><img src="img/collection.jpg" alt="Collection page with filters" loading="lazy"><figcaption>Collection page: filters come from the Shopify Search &amp; Discovery app. The grid switch (2/3/4 per row) works on its own.</figcaption></figure><figure class="shot"><img src="img/cart.jpg" alt="Cart drawer" loading="lazy"><figcaption>The cart drawer opens when a customer clicks Add to bag. No setup needed.</figcaption></figure><div class="tip">The demo store shows sample products and photos. Your new store won't have them, so sections show placeholders until you add your own products and pick your collections in each section.</div>
 </section>
 
 <section id="pages">
-<h2>10. About, Contact &amp; FAQ pages</h2>
+<h2>10. About, Contact &amp; FAQ pages</h2><div class="duo"><figure class="shot"><img src="img/about.jpg" alt="About page" loading="lazy"><figcaption>About page (template <code>about</code>)</figcaption></figure><figure class="shot"><img src="img/contact.jpg" alt="Contact page" loading="lazy"><figcaption>Contact page (template <code>contact</code>)</figcaption></figure></div>
 <ol>
 <li>Go to <span class="path">Online Store → Pages → Add page</span>. Give it a title (for example “About”).</li>
 <li>On the right, under <b>Theme template</b>, choose <code>about</code>, <code>contact</code>, <code>faq</code> or <code>nail-guide</code>. Click <b>Save</b>.</li>
@@ -248,7 +196,7 @@ assign cat_handles = 'press-on-nails|nail-art|nail-polish|nail-accessories|nail-
 </section>
 
 <section id="footer">
-<h2>11. Footer</h2>
+<h2>11. Footer</h2><figure class="shot"><img src="img/footer.jpg" alt="Footer with numbered parts" loading="lazy"><figcaption><b>1</b> Newsletter heading and description · <b>2</b> Brand description · <b>3</b> Shop menu · <b>4</b> Shop by style (built in) · <b>5</b> Help menu. All of these are in Footer › Studio footer.</figcaption></figure>
 <ol>
 <li>In the theme editor, click <b>Footer → Studio footer</b>.</li>
 <li>Edit the <b>Brand description</b>, <b>Newsletter heading</b> and <b>Newsletter description</b>.</li>
@@ -285,8 +233,5 @@ assign cat_handles = 'press-on-nails|nail-art|nail-polish|nail-accessories|nail-
 <p>Message us through <a href="https://www.etsy.com/shop/PrimeThemeStudio">PrimeThemeStudio on Etsy</a>. We usually reply within 1 to 2 business days.</p>
 </section>
 
-</main>
-</div>
-<footer>Rosé Ritual Shopify Theme · © PrimeThemeStudio</footer>
-</body>
-</html>
+</main></div>
+<footer class="foot">Rosé Ritual Shopify theme · by Prime Theme Studio</footer><script src="docs.js" defer></script></body></html>
